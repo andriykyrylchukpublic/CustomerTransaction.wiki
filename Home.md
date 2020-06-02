@@ -1,1 +1,1 @@
-Azure, Welcome to the CustomerTransaction wiki!
+Azure, Welcome to the CustomerTransaction wiki, hi!
